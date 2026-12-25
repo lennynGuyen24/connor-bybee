@@ -1,0 +1,1 @@
+import{C as e,T as t}from"./usePointer-C2M_wO23.js";function n(n,r,i){let a=new t().load(n,r,void 0,i);return a.flipY=!1,a.premultiplyAlpha=!0,a.generateMipmaps=!0,a.minFilter=e,a}var r=.9;export{n,r as t};
