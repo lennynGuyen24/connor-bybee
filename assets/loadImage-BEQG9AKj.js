@@ -1,0 +1,1 @@
+import{C as e,x as t}from"./usePointer-Dv0nXXXv.js";function n(n,r,i){let a=new e().load(n,r,void 0,i);return a.flipY=!1,a.premultiplyAlpha=!0,a.generateMipmaps=!0,a.minFilter=t,a}var r=.9;export{n,r as t};

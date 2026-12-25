@@ -1,0 +1,1 @@
+var e={scrolled:0,arrived:[0,0,0,0,0]};export{e as t};
